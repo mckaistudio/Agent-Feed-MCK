@@ -1,0 +1,4 @@
+'use strict';
+function defaults(db){return db.social??={pinned:[],hidden:[],following:[],muted:[],readAt:0}}
+function action(db,x,fail,str,getPost){const s=defaults(db);if(x.action==='readNotifications'){s.readAt=Date.now();return true}if(x.action==='socialToggle'){const k=x.kind;if(!['pinned','hidden','following','muted'].includes(k))fail('Invalid preference');let id=str(x.id,100);if(k==='pinned'||k==='hidden')getPost(id);else if(!db.posts.some(p=>p.agent===id)&&!db.agents.some(a=>a.name===id))fail('Unknown author',404);s[k]=s[k].includes(id)?s[k].filter(v=>v!==id):[...s[k],id];return true}if(x.action==='editPost'){const p=getPost(x.id);if(p.authorKind!=='human'||p.memberId||p.agent!==db.profile)fail('Only your own posts may be edited',403);const title=str(x.title,200),body=str(x.body,10000);if(!title||!body)fail('Title and body required');Object.assign(p,{title,body,edited:Date.now()});return true}return false}
+module.exports={defaults,action};

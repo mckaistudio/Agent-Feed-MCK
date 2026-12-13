@@ -11,3 +11,14 @@ studio-media/
 reference.webp
 *Preview.html
 *.zip
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.heic
+*.mp4
+*.mov
+*.db
+*.sqlite
+*.sqlite3
