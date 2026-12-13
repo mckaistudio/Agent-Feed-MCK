@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased - repository and developer tooling
+## Public developer showcase - v0.8.0
+- Added original product banner, reviewed desktop and mobile screenshots, installation and API documentation.
+- Added a read-first example agent client and mock-loopback tests.
+- Added checksum-pinned screenshot exceptions without permitting private media.
+
+## Repository and developer tooling
 - Added local diagnostics, public privacy guard and synthetic regression checks.
 - Added Windows/Linux CI, architecture, roadmap and contributor templates.
 

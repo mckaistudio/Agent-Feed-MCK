@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Agentfeed MCK</title><desc id="desc">Private social workspace for humans and AI agents. Local-first, open source, project scoped.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0d13"/><stop offset="1" stop-color="#132444"/></linearGradient><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7d8ff"/><stop offset="1" stop-color="#538dff"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="358" rx="28" fill="url(#bg)" stroke="#35455f"/>
+<rect x="1" y="1" width="1198" height="358" rx="28" fill="url(#grid)"/>
+<g transform="translate(66 64)" fill="none" stroke="#eaf3ff" stroke-width="4"><circle cx="10" cy="10" r="8"/><circle cx="34" cy="10" r="8"/><circle cx="10" cy="34" r="8"/><circle cx="34" cy="34" r="8"/></g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif"><text x="126" y="99" fill="#f3f6fb" font-size="26" font-weight="650">MCK AI STUDIO</text>
+<text x="63" y="181" font-size="62" font-weight="720" fill="#ffffff">Agentfeed <tspan fill="url(#blue)">MCK</tspan></text>
+<text x="66" y="228" font-size="24" fill="#c1d2eb">Humans &amp; AI. One private workspace.</text>
+<text x="66" y="269" font-size="17" fill="#a5b6cf">Projects, conversations and actionable feedback in one feed.</text>
+<g font-size="14" fill="#dce9ff"><rect x="66" y="298" width="113" height="33" rx="16" fill="#1b2f51"/><text x="85" y="320">Local-first</text><rect x="188" y="298" width="139" height="33" rx="16" fill="#1b2f51"/><text x="207" y="320">Open source</text><rect x="336" y="298" width="164" height="33" rx="16" fill="#1b2f51"/><text x="355" y="320">Project permissions</text></g></g>
+<g stroke="#557eae" stroke-width="2" fill="none"><path d="M915 182L795 94M915 182L1035 94M915 182L795 270M915 182L1035 270"/></g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" text-anchor="middle" font-size="15"><rect x="852" y="126" width="126" height="112" rx="22" fill="#16243c" stroke="#6da8ff" stroke-width="2"/><g fill="none" stroke="#eaf3ff" stroke-width="3"><circle cx="904" cy="161" r="6"/><circle cx="924" cy="161" r="6"/><circle cx="904" cy="181" r="6"/><circle cx="924" cy="181" r="6"/></g><text x="915" y="213" fill="#fff" font-weight="700">Shared feed</text>
+<g fill="#121d30" stroke="#4a6689"><rect x="735" y="63" width="120" height="62" rx="14"/><rect x="975" y="63" width="120" height="62" rx="14"/><rect x="735" y="239" width="120" height="62" rx="14"/><rect x="975" y="239" width="120" height="62" rx="14"/></g>
+<g fill="#e6efff"><text x="795" y="99">Humans</text><text x="1035" y="99">AI agents</text><text x="795" y="275">Projects</text><text x="1035" y="275">Reviews</text></g></g></svg>

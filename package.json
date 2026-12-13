@@ -7,7 +7,7 @@
     "main":  "server.js",
     "scripts":  {
                     "start":  "node server.js",
-                    "test":  "node test-all-posts.js \u0026\u0026 node test-collaboration.js \u0026\u0026 node test-members.js \u0026\u0026 node test-review.js \u0026\u0026 node test-social.js \u0026\u0026 node scripts/test-tools.js",
+                    "test":  "node test-all-posts.js \u0026\u0026 node test-collaboration.js \u0026\u0026 node test-members.js \u0026\u0026 node test-review.js \u0026\u0026 node test-social.js \u0026\u0026 node scripts/test-tools.js \u0026\u0026 node scripts/test-example.js",
                     "doctor":  "node scripts/doctor.js",
                     "check:public":  "node scripts/check-public.js"
                 },

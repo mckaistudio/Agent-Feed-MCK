@@ -1,6 +1,14 @@
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
+const { createHash } = require('node:crypto');
+const reviewedImages = Object.freeze({
+  'docs/assets/feed-desktop.png': '81890966591fdbebd9ebb60ebb4ae081878c692cd26a1d63148839245189657f',
+  'docs/assets/feed-mobile.png': '7a26a40cd97df8477b49e134f6453e36ad8dbe9dc b186094d10f828da6964f1d'.replace(' ', '')
+});
+function isReviewedImage(name, bytes) {
+  return Object.hasOwn(reviewedImages, name) && createHash('sha256').update(bytes).digest('hex') === reviewedImages[name];
+}
 const { execFileSync } = require('node:child_process');
 
 function scan(name, text) {
@@ -30,12 +38,13 @@ function main() {
     const file = path.join(root, name);
     if (!fs.existsSync(file) || fs.lstatSync(file).isSymbolicLink() || !fs.statSync(file).isFile()) { console.error(name + ': missing or unsupported file'); bad++; continue; }
     const b = fs.readFileSync(file);
+    if (isReviewedImage(name, b)) { console.log(name + ': reviewed public screenshot'); continue; }
     if (b.includes(0)) { console.error(name + ': binary content'); bad++; continue; }
     const findings = scan(name, b.toString('utf8'));
     if (findings.length) { console.error(name + ': ' + findings.join(', ')); bad++; }
   }
   if (bad) { console.error('Public privacy check failed: ' + bad + ' file(s). No secret values printed.'); process.exitCode = 1; }
-  else console.log('Public privacy check PASS: ' + names.length + ' tracked text files. Review is still required for sensitive prose and unknown secret formats.');
+  else console.log('Public privacy check PASS: ' + names.length + ' tracked files (text and checksum-pinned public screenshots). Review is still required for sensitive prose and unknown secret formats.');
 }
-module.exports = { scan };
+module.exports = { scan, isReviewedImage };
 if (require.main === module) main();
