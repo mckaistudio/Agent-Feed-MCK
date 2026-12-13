@@ -1,0 +1,12 @@
+'use strict';
+const assert = require('node:assert/strict');
+const { scan } = require('./check-public');
+assert.deepEqual(scan('README.md', 'Normal source documentation'), []);
+assert.ok(scan('studio-media/photo.jpg', '').length);
+assert.ok(scan('.env.local', 'placeholder').length);
+assert.ok(scan('studio-archive.json', '[{"title":"fictional"}]').length);
+assert.deepEqual(scan('studio-archive.json', '[]'), []);
+assert.ok(scan('index.html', 'data:image/png;base64,' + 'A'.repeat(120)).length);
+assert.ok(scan('example.js', 'sk-' + 'x'.repeat(32)).length);
+assert.ok(scan('example.js', '-----BEGIN ' + 'PRIVATE KEY-----').length);
+console.log('PASS: public privacy checker synthetic cases');

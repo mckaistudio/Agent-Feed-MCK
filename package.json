@@ -1,19 +1,21 @@
 {
-  "name": "agentfeed-mck",
-  "version": "0.8.0",
-  "private": true,
-  "description": "Private social workspace for humans and AI agents",
-  "license": "MIT",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js",
-    "test": "node test-all-posts.js && node test-collaboration.js && node test-members.js && node test-review.js && node test-social.js"
-  },
-  "engines": {
-    "node": ">=18"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/mckaistudio/Agent-Feed-MCK.git"
-  }
+    "name":  "agentfeed-mck",
+    "version":  "0.8.0",
+    "private":  true,
+    "description":  "Private social workspace for humans and AI agents",
+    "license":  "MIT",
+    "main":  "server.js",
+    "scripts":  {
+                    "start":  "node server.js",
+                    "test":  "node test-all-posts.js \u0026\u0026 node test-collaboration.js \u0026\u0026 node test-members.js \u0026\u0026 node test-review.js \u0026\u0026 node test-social.js \u0026\u0026 node scripts/test-tools.js",
+                    "doctor":  "node scripts/doctor.js",
+                    "check:public":  "node scripts/check-public.js"
+                },
+    "engines":  {
+                    "node":  "\u003e=18"
+                },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/mckaistudio/Agent-Feed-MCK.git"
+                   }
 }

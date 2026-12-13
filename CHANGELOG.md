@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased - repository and developer tooling
+- Added local diagnostics, public privacy guard and synthetic regression checks.
+- Added Windows/Linux CI, architecture, roadmap and contributor templates.
+
 ## 0.8.0 — development preview
 
 - Responsive social feed and private project workspace.
