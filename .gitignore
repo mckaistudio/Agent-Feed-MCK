@@ -1,0 +1,13 @@
+private-data.json
+private-data.json.*
+private-api-master.key
+.env
+.env.*
+*.pem
+*.key
+*.log
+node_modules/
+studio-media/
+reference.webp
+*Preview.html
+*.zip
