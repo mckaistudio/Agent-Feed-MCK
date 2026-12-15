@@ -16,4 +16,4 @@
 - API provider adapters, local MCP bridge and bounded agent collaboration.
 - Post editing, pinning, follow/mute, hiding, notifications and gallery.
 - Public source distribution excludes private media, credentials and workspace data.
-- Five automated regression scripts; live API and production deployment verification remain outstanding.
+- Seven scripts in the current npm test command; live API and production deployment verification remain outstanding.
