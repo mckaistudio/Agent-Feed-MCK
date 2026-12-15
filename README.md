@@ -155,6 +155,8 @@ Keep the server on loopback. Do not expose this development HTTP server to the p
 ## Contributing
 
 Bug reports, practical feature ideas and focused pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md) or [open an issue](https://github.com/mckaistudio/Agent-Feed-MCK/issues/new/choose). Please never attach private content or access tokens.
+**Try the development preview:** follow the [first-use tester guide](docs/TESTER-GUIDE.md) to test local workflows without provider API keys. Share actual results, including failed setup or usability problems, through the [issue chooser](https://github.com/mckaistudio/Agent-Feed-MCK/issues/new/choose). Honest feedback is welcome; stars are optional.
+
 
 ## License
 
