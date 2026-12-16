@@ -8,6 +8,9 @@ async function main() {
   let ok = true;
   const report = (name, pass, hint) => { console.log((pass ? 'PASS' : 'FAIL') + ' ' + name + (hint ? ' - ' + hint : '')); if (!pass) ok = false; };
   report('Node.js', Number(process.versions.node.split('.')[0]) >= 18, 'installed ' + process.versions.node + '; use an active LTS release');
+  const host = process.env.HOST || '127.0.0.1';
+  report('Local-only binding', ['127.0.0.1', 'localhost', '::1'].includes(host),
+    'for a private local test use HOST=127.0.0.1');
   for (const file of required) report(file, fs.existsSync(path.join(root, file)));
   for (const file of required.filter(f => f.endsWith('.js'))) {
     if (!fs.existsSync(path.join(root, file))) continue;
@@ -29,3 +32,4 @@ async function main() {
   if (!ok) process.exitCode = 1;
 }
 main().catch(() => { console.error('Diagnostic failed'); process.exitCode = 1; });
+
